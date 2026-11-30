@@ -1,55 +1,29 @@
-# Check Even or Odd Number
+# """Problem: ATM PIN Verification
+# Problem Statement:
 
-num = 10
+# Write a Python program that asks the user to enter an ATM PIN.
 
-if num % 2 == 0:
-    print("Even Number")
-else:
-    print("Odd Number")
+# Requirements:
+# 1. Store the correct PIN.
+# 2. Allow the user a maximum of 3 attempts.
+# 3. If the PIN is correct, display "Login Successful".
+# 4. If the PIN is incorrect, display "Incorrect PIN".
+# 5. If all 3 attempts fail, display "Account Temporarily Locked"."""
 
+correct_pin = 1234
+attempts = 0
 
-#  Find the Largest of Three Numbers
+while attempts < 3:
 
-a = 10
-b = 25
-c = 15
+    entered_pin = int(input("Enter ATM PIN: "))
 
-if a > b and a > c:
-    print("Largest Number:", a)
-elif b > a and b > c:
-    print("Largest Number:", b)
-else:
-    print("Largest Number:", c)
+    if entered_pin == correct_pin:
+        print("Login Successful")
+        break
 
+    else:
+        print("Incorrect PIN")
+        attempts += 1
 
-#  Check Leap Year
-
-year = 2024
-
-if year % 400 == 0:
-    print("Leap Year")
-elif year % 100 == 0:
-    print("Not a Leap Year")
-elif year % 4 == 0:
-    print("Leap Year")
-else:
-    print("Not a Leap Year")
-
-
-#  Print Multiplication Table
-
-num = 5
-
-for i in range(1, 11):
-    print(num, "x", i, "=", num * i)
-
-
-#  Find Factorial of a Number
-
-num = 5
-factorial = 1
-
-for i in range(1, num + 1):
-    factorial = factorial * i
-
-print("Factorial:", factorial)
+if attempts == 3:
+    print("Account Temporarily Locked")

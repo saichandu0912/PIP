@@ -1,90 +1,111 @@
-# example1#
-print("Hello, World!")
-# version check #
-import sys
+# Integer
+student_id = 101
 
-print(sys.version)
-#  Indetation#
-if 5 > 2:
-    print("Five is greater than two!")
-# Global variable #
-x = "awesome"
+# String
+student_name = "Chandu"
 
+# Float
+percentage = 85.75
 
-def myfunc():
-    x = "fantastic"
-    print("Python is " + x)
+# Boolean
+is_passed = True
 
+# List
+subjects = ["Python", "Java", "SQL"]
 
-myfunc()
+# Tuple
+grades = ("A", "B", "A")
 
-print("Python is " + x)
-#   12345678#
+# Set
+unique_marks = {80, 90, 85, 80}
 
-# Add Two Numbers
+# Dictionary
+student = {
+    "id": student_id,
+    "name": student_name,
+    "percentage": percentage,
+    "passed": is_passed,
+    "subjects": subjects,
+}
 
-a = 10
-b = 20
+# None
+remarks = None
 
-sum = a + b
-
-print("Sum:", sum)
-
-
-#  Swap Two Variables
-
-a = 10
-b = 20
-
-a, b = b, a
-
-print("After Swapping:")
-print("a =", a)
-print("b =", b)
+print(student)
+print(type(student))
 
 
-#  Calculate Simple Interest
+# ####operators#####
+# """Problem Statement:
 
-p = 1000
-r = 5
-t = 2
+# Write a Python program to store student details, calculate total marks and average percentage, and check whether the student is eligible to pass.
 
-si = (p * r * t) / 100
+# The program should:
+# 1. Store student name, age, and marks in 3 subjects.
+# 2. Calculate total marks.
+# 3. Calculate average marks.
+# 4. Check whether the student passed or failed.
+# 5. Check whether the student is eligible for a scholarship.
+# 6. Display all student details."""
+# Student Details
+name = "Chandu"
+age = 22
 
-print("Simple Interest:", si)
+# Subject Marks
+marks1 = 80
+marks2 = 75
+marks3 = 90
 
+# Other Details
+attendance = 85.5
+is_registered = True
 
-# Convert Celsius to Fahrenheit
+subjects = ["Python", "Java", "SQL"]
+remarks = None
 
-c = 30
+# 1. Arithmetic Operators
+total_marks = marks1 + marks2 + marks3
+average = total_marks / 3
 
-f = (c * 9 / 5) + 32
+print("Total Marks:", total_marks)
+print("Average:", average)
 
-print("Fahrenheit:", f)
+# 2. Comparison Operators
+passed = average >= 40
 
+print("Passed:", passed)
 
-#  Find the Area of a Circle
+# 3. Logical Operators
+scholarship = average >= 80 and attendance >= 75
 
-r = 5
+print("Scholarship Eligible:", scholarship)
 
-area = 3.14 * r * r
+# 4. Assignment Operators
+total_marks += 5
 
-print("Area of Circle:", area)
+print("Updated Total Marks:", total_marks)
 
+# 5. Membership Operators
+print("Python Subject:", "Python" in subjects)
 
-#  Check Positive, Negative, or Zero
+# 6. Identity Operators
+print("Remarks Not Available:", remarks is None)
 
-num = -5
+# 7. Bitwise Operators
+a = 5
+b = 3
 
-if num > 0:
-    print("Positive Number")
+print("Bitwise AND:", a & b)
 
-elif num < 0:
-    print("Negative Number")
+# Student Dictionary
+student_details = {
+    "name": name,
+    "age": age,
+    "subjects": subjects,
+    "total_marks": total_marks,
+    "average": average,
+    "passed": passed,
+}
 
-else:
-    print("Zero")
-# and operation#
-a = 10
-b = 20
-print(a > 5 and b > 15)
+print("\nStudent Details:")
+print(student_details)
